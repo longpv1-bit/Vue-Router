@@ -1,5 +1,9 @@
 <template>
-  <h1>Routeopedia</h1>
+  <div>
+    <Header></Header>
+    <router-view></router-view>
+  </div>
 </template>
-
-<style scoped></style>
+<script setup>
+import Header from "./components/Layout/Header.vue";
+</script>
