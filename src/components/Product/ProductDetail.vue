@@ -4,10 +4,11 @@
     <h1 v-if="route.params.productId">
       Product Detail for ID {{ route.params.productId }} Product Detail for ID
     </h1>
+    <h1 v-else>No Product ID provided.</h1>
+
     <h1 v-if="route.params.categoryId">
       Product Detail for ID {{ route.params.categoryId }} Product Detail for ID
     </h1>
-    <h1 v-else>No Product ID provided.</h1>
   </div>
 </template>
 <script setup>
